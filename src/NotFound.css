@@ -1,0 +1,28 @@
+.not-found-page {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 0 auto;
+    animation: fadeIn 0.5s ease;
+  }
+  
+  .error-code {
+    font-size: 8rem;
+    color: #667eea;
+    margin-bottom: 20px;
+    line-height: 1;
+  }
+  
+  .error-title {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .error-message {
+    color: #666;
+    margin-bottom: 30px;
+  }
